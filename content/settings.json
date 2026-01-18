@@ -1,0 +1,12 @@
+{
+  "fontFamily": "\"Times New Roman\", Times, serif",
+  "bodyFontSize": "24px",
+  "primaryColor": "#ffffff",
+  "secondaryColor": "#718096",
+  "accentColor": "#ed8936",
+  "textColor": "#2d3748",
+  "bgColor": "#ffffff",
+  "lightBg": "#f7fafc",
+  "borderColor": "#e2e8f0",
+  "navTextColor": "#3d3d3d"
+}
